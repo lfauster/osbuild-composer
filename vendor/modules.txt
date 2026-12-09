@@ -685,7 +685,7 @@ github.com/oracle/oci-go-sdk/v54/workrequests
 ## explicit; go 1.24.12
 github.com/osbuild/blueprint/internal/common
 github.com/osbuild/blueprint/pkg/blueprint
-# github.com/osbuild/image-builder v0.274.1-0.20261202125316-d2dd5d2c109d
+# github.com/osbuild/image-builder v0.274.1-0.20261208134202-2d28ebec84c8
 ## explicit; go 1.25.0
 github.com/osbuild/image-builder/data/dependencies
 github.com/osbuild/image-builder/data/distrodefs
@@ -708,9 +708,11 @@ github.com/osbuild/image-builder/pkg/crypt
 github.com/osbuild/image-builder/pkg/customizations/anaconda
 github.com/osbuild/image-builder/pkg/customizations/bootc
 github.com/osbuild/image-builder/pkg/customizations/fdo
+github.com/osbuild/image-builder/pkg/customizations/firmware
 github.com/osbuild/image-builder/pkg/customizations/firstboot
 github.com/osbuild/image-builder/pkg/customizations/fsnode
 github.com/osbuild/image-builder/pkg/customizations/ignition
+github.com/osbuild/image-builder/pkg/customizations/kernelmodules
 github.com/osbuild/image-builder/pkg/customizations/kickstart
 github.com/osbuild/image-builder/pkg/customizations/oci
 github.com/osbuild/image-builder/pkg/customizations/oscap
